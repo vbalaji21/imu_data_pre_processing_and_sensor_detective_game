@@ -1,0 +1,20 @@
+# Ignore everything inside dataset
+dataset-room1_512_16/**
+
+# Re-allow ONLY the IMU CSV used by notebook
+!dataset-room1_512_16/
+!dataset-room1_512_16/mav0/
+!dataset-room1_512_16/mav0/imu0/
+!dataset-room1_512_16/mav0/imu0/data.csv
+
+# Python/Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Large binaries
+*.zip
+*.bag
+*.tar
+*.npy
+*.npz
+*.mp4
